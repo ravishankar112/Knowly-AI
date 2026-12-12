@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ✦ Knowly AI – Intelligent PDF RAG Chatbot
 
 An AI-powered PDF Question Answering application built using **Retrieval-Augmented Generation (RAG)**. Knowly AI enables users to upload PDF documents and ask questions in natural language to receive relevant, context-aware answers powered by Large Language Models (LLMs).
@@ -176,3 +177,7 @@ By combining semantic search, vector databases, and Large Language Models, Knowl
 ⭐ If you find this project useful, consider giving the repository a star!
 
 **Built with Python, LangChain, ChromaDB, HuggingFace, Groq and Streamlit.**
+=======
+# Knowly-AI
+AI-powered PDF Question Answering Chatbot using RAG, LangChain, HuggingFace, ChromaDB and Groq.
+>>>>>>> 77670eb31e7c1c4e38a416ef7358ade5e1e0d364
