@@ -1,0 +1,27 @@
+
+# Web Application
+streamlit
+
+# Environment Variables
+python-dotenv
+
+# LangChain Core
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# HuggingFace Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Vector Database
+chromadb
+
+# Groq LLM
+langchain-groq
+
+# PDF Processing
+pypdf
+
+# Machine Learning
+torch
